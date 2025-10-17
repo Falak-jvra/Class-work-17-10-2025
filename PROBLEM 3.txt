@@ -1,0 +1,40 @@
+// Online C++ compiler to run C++ program online
+#include <iostream>
+#include <iomanip>
+
+using namespace std;
+int main() {
+     int num;
+     float pie=3.14,r,length,width,base,height;
+   cout <<"Enter OP number:";
+   cin>>num;
+  
+         switch (num)
+    {
+    case 1:
+    cout << "enter radius:";
+    cin>>r;
+    cout << "Area of circle:"<<2*pie*r;
+    break;
+    case 2:
+    cout <<"enter length:";
+    cin>>length;
+    cout <<"enter width:";
+    cin>>width;
+    cout << "Area of Rectangle:"<<length*width;
+    break;
+    case 3:
+    cout <<"enter height:";
+    cin >> height;
+    cout <<"enter base:";
+    cin >>base;
+    cout <<"area or triangle: "<<0.5*(height*base);
+    break;
+   
+    default:
+    cout <<"invalid day";
+    }
+   
+
+    return 0;
+}

@@ -1,0 +1,26 @@
+#include <iostream>
+#include <iomanip>
+using namespace std;
+int main()
+{
+    int  secretvalue=1 ,guess;
+   cout <<"=========GUESSINGB SECRET NUMBER======="<<endl;
+    while (true) 
+    {
+        cout << "Enter your guess: ";
+        cin >> guess;
+
+        if (guess==secretvalue)
+        {
+            cout << "\t\t\t\tCongratulations!" << endl;
+            break;
+        } 
+        else if (guess > secretvalue) 
+        {
+            cout << "Too high! " << endl;
+        } 
+        else 
+                    cout << "Too low! " << endl;
+    }
+    return 0;
+}
